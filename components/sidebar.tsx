@@ -15,6 +15,7 @@ import {
   Workflow,
   Users
 } from "lucide-react"
+import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import { cn } from "@/lib/utils"
 
@@ -224,14 +225,18 @@ export function Sidebar({
       {/* Footer */}
       <div className="p-4 border-t border-border">
         <div className="flex gap-2">
-          <Button variant="ghost" size="sm" className="flex-1">
-            <Workflow className="w-4 h-4" />
-            {isExpanded && <span className="ml-2">Agents</span>}
-          </Button>
-          <Button variant="ghost" size="sm" className="flex-1">
-            <Users className="w-4 h-4" />
-            {isExpanded && <span className="ml-2">Orchestrate</span>}
-          </Button>
+          <Link href="/agents" className="flex-1">
+            <Button variant="ghost" size="sm" className="w-full">
+              <Workflow className="w-4 h-4" />
+              {isExpanded && <span className="ml-2">Agents</span>}
+            </Button>
+          </Link>
+          <Link href="/orchestrate" className="flex-1">
+            <Button variant="ghost" size="sm" className="w-full">
+              <Users className="w-4 h-4" />
+              {isExpanded && <span className="ml-2">Orchestrate</span>}
+            </Button>
+          </Link>
         </div>
       </div>
     </motion.div>

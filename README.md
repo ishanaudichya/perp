@@ -11,6 +11,13 @@ A modern, minimalist AI chat interface built with Next.js, featuring a ChatGPT/P
 - **Real-time Typing**: Animated typing indicators and loading states
 - **Markdown Support**: Rich text rendering with code syntax highlighting
 
+### 🔧 Agent Builder
+- **Visual Workflow Designer**: Drag-and-drop interface with ReactFlow
+- **Comprehensive Node Library**: 50+ pre-built nodes across 8 categories
+- **Professional Properties Panel**: Detailed node configuration and testing
+- **Workflow Management**: Save, load, and organize agent workflows
+- **Real-time Preview**: Live workflow execution and debugging
+
 ### 🎨 Design & UX
 - **Minimalist Dark Theme**: Custom dark theme with subtle gradients
 - **Smooth Animations**: Framer Motion powered spring animations
@@ -63,7 +70,13 @@ nexus-ai/
 │   ├── ui/               # shadcn/ui components
 │   ├── sidebar.tsx       # Collapsible sidebar
 │   ├── chat-interface.tsx # Main chat UI
-│   └── loading-dots.tsx  # Animated loading indicator
+│   ├── loading-dots.tsx  # Animated loading indicator
+│   ├── agent-sidebar.tsx # Agent library sidebar
+│   ├── workflow-toolbar.tsx # Workflow toolbar
+│   ├── node-library.tsx  # Node library panel
+│   ├── custom-node.tsx   # ReactFlow custom nodes
+│   ├── custom-edge.tsx   # ReactFlow custom edges
+│   └── properties-panel.tsx # Node properties panel
 ├── lib/                  # Utilities and services
 │   ├── ai-service.ts     # AI integration service
 │   └── utils.ts          # Helper functions
@@ -104,11 +117,12 @@ ANTHROPIC_API_KEY=your_anthropic_key
 - [x] Smooth animations and interactions
 - [x] AI SDK integration foundation
 
-### Phase 2: Agent Builder (Coming Soon)
-- [ ] Visual workflow designer with ReactFlow
-- [ ] Node-based agent creation
-- [ ] Plugin system for custom tools
-- [ ] Workflow automation and testing
+### Phase 2: Agent Builder ✅
+- [x] Visual workflow designer with ReactFlow
+- [x] Node-based agent creation
+- [x] Comprehensive node library (50+ nodes)
+- [x] Professional properties panel
+- [x] Workflow automation and testing
 
 ### Phase 3: Agent Orchestration (Future)
 - [ ] Multi-agent communication

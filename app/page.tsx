@@ -4,6 +4,7 @@ import { useState, useEffect } from "react"
 import { Sidebar } from "@/components/sidebar"
 import { ChatInterface } from "@/components/chat-interface"
 import { aiService, type ChatMessage } from "@/lib/ai-service"
+import Link from "next/link"
 
 interface Message {
   id: string
